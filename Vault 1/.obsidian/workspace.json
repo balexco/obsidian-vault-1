@@ -69,12 +69,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IoT.md",
+                "file": "IoT/IoT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "IoT"
+            }
+          },
+          {
+            "id": "696f76a4338faa9a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IoT/Guião.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guião"
+            }
+          },
+          {
+            "id": "445384918623ca8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IoT/Guião.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guião"
             }
           },
           {
@@ -92,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -273,12 +301,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c52bcb2c964c259a",
+  "active": "445384918623ca8f",
   "lastOpenFiles": [
+    "IoT/IoT.md",
+    "file:C:/Users/bruna/Downloads/Guiao_Apresentacao_DormIoT.md",
+    "IoT/Guião.md",
+    "IoT",
     "Pasted image 20261201001002.png",
     "Pasted image 20261201000915.png",
     "SAC/Linearização do sistema barra + hélice.md",
-    "IoT.md",
     "file:C:/Users/bruna/Downloads/linearizacao_passo_a_passo.md",
     "EDA/Complexity, searching and sorting.md",
     "file:C:/Users/bruna/Documents/3º ano - 1º sem/EDA/Projeto/Nova pasta/GUIA_PULSUS.md",
@@ -294,7 +325,6 @@
     "Pasted image 20261123004024.png",
     "Pasted image 20261123004009.png",
     "Pasted image 20261123002320.png",
-    "Pasted image 20261123002301.png",
     "PSFI",
     "Anatomia/1. Osteologia/1. Cabeça Óssea.md",
     "file:C:/Users/bruna/Downloads/PSFI_PL10_respostas_Q1_Q9.md",
@@ -316,11 +346,9 @@
     "Sem título.canvas",
     "Anatomia/2. Artrologia/Articulação Sacro-Ilíaca.md",
     "Anatomia/Figuras/artrologia",
-    "Anatomia/Figuras/osteologia",
     "Anatomia/1. Osteologia/3. Esqueleto Apendicular.md",
     "Anatomia/1. Osteologia/2. Pequenos Ossos Maciço Facial.md",
     "Excalidraw/Drawing 2026-10-20 21.16.09.excalidraw.md",
-    "Bem-vindo.md",
-    "crie uma ligação.md"
+    "Bem-vindo.md"
   ]
 }
