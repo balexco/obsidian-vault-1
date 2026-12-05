@@ -139,12 +139,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ISBI/Resumos Aulas Práticas.md",
+                "file": "ISBI/Resumos ISBI Componente Laboratorial.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Resumos Aulas Práticas"
+              "title": "Resumos ISBI Componente Laboratorial"
             }
           },
           {
@@ -224,7 +224,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 279.1000061035156
+    "width": 279.1000061035156,
+    "collapsed": true
   },
   "right": {
     "id": "43a87dc052f877c1",
@@ -346,7 +347,7 @@
   "active": "0659a663a4c01e78",
   "lastOpenFiles": [
     "SAC/Termo da gravidade com ou sem φ₀.md",
-    "ISBI/Resumos Aulas Práticas.md",
+    "ISBI/Resumos ISBI Componente Laboratorial.md",
     "ISBI",
     "IoT/Setup.md",
     "IoT/IoT.md",
