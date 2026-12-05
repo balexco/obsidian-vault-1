@@ -2,7 +2,7 @@ Influência da adsorção de proteínas na adesão bacteriana a biomateriais
 
 ## Resumo geral
 
-Neste trabalho quisemos perceber se cobrir a superfície de um biomaterial com uma proteína muda a forma como as bactérias aderem a esse material. Quando um biomaterial é colocado no corpo, a primeira coisa que acontece é as proteínas dos fluidos biológicos adsorverem à sua superfície. As células e as bactérias que chegam depois já não encontram o material "nu", encontram uma camada de proteínas. Por isso, o tipo de proteína que fica na superfície pode decidir se as bactérias aderem mais ou menos.
+Neste trabalho quisemos perceber se cobrir a superfície de um biomaterial com uma proteína muda a forma como as bactérias aderem a esse material. Quando um biomaterial é colocado no corpo, a primeira coisa que acontece é as proteínas dos fluidos biológicos adsorverem à sua superfície. As células e as bactérias que chegam depois encontram uma camada de proteínas. Por isso, o tipo de proteína que fica na superfície pode decidir se as bactérias aderem mais ou menos.
 
 Para testar isto, usámos duas proteínas modelo com comportamentos diferentes: a albumina (HSA), que não tem locais específicos de ligação para células nem para bactérias, e a fibronectina (FN), que é uma proteína adesiva. Como controlo usámos amostras imersas apenas em PBS, sem proteína.
 
@@ -48,6 +48,10 @@ Porque é que se usaram dois materiais diferentes? O ângulo de contacto precisa
 
 O trabalho dividiu-se em quatro etapas, feitas por esta ordem ao longo das aulas.
 
+<p align="center">
+  <img src="ISBI/Figuras/diagrama_met.png" width="500" />
+</p>
+
 Na primeira etapa, a pré-imersão, as amostras de HA e de PCL foram lavadas com PBS e colocadas numa placa de 24 poços com 500 µL da solução de pré-imersão: PBS no controlo, albumina ou fibronectina nas outras. Ficaram a incubar 60 minutos a 37 °C, para que a proteína adsorvesse à superfície. No fim lavaram-se três vezes com PBS, para remover a proteína que não ficou adsorvida, e deixaram-se em PBS até serem usadas.
 
 Na segunda etapa mediu-se o ângulo de contacto nos discos de HA. Para isso usou-se um tensiómetro ótico, que primeiro mede a tensão superficial do líquido (gota suspensa) e depois o ângulo que uma gota desse líquido faz quando é pousada na superfície (gota séssil). Com estes valores calcularam-se os trabalhos de adesão e de coesão.
@@ -56,12 +60,6 @@ Na terceira etapa, as amostras de PCL foram incubadas numa suspensão de S. epid
 
 Na quarta etapa, as amostras foram colocadas em 500 µL de PBS e levadas aos ultrassons, para soltar as bactérias aderidas para o líquido. Esse líquido foi diluído em série (diluições de 10 vezes) e de cada diluição colocou-se uma gota de 10 µL numa placa de NA. Depois da incubação contaram-se as colónias e calculou-se a concentração de bactérias aderidas em UFC/mL.
 
-
-
-O esquema seguinte resume o percurso das amostras.
-
-Mapa da experiência
-
 |Etapa|O que se fez|Para quê|
 |---|---|---|
 |1. Pré-imersão|500 µL de PBS, HSA ou FN; 60 min a 37 °C; 3 lavagens com PBS|Adsorver a proteína e remover a que não ficou ligada|
@@ -69,32 +67,6 @@ Mapa da experiência
 |3. Adesão bacteriana|PCL em 10⁸ UFC/mL; 1 h a 37 °C, 70 rpm; 3 lavagens; poço limpo|Deixar as bactérias aderir e remover as que não aderiram|
 |4. Contagem de UFC|Ultrassons em 500 µL de PBS; 3 diluições sucessivas; gotas de 10 µL em NA; contagem|Quantificar as bactérias que estavam aderidas|
 
-## 0.6 Resultados gerais
+## Resultados gerais
 
 Do ponto de vista teórico, esperava-se que as duas proteínas tivessem efeitos opostos. A albumina não tem sequências de ligação (como a sequência RGD) reconhecidas pelas bactérias e tem um efeito "passivante", por isso esperava-se menos bactérias aderidas do que no controlo. A fibronectina é uma proteína adesiva, reconhecida pelas adesinas das bactérias, por isso esperava-se mais bactérias aderidas do que no controlo. Em relação à molhabilidade, esperava-se que a adsorção de proteína alterasse o ângulo de contacto, porque muda a química da superfície que contacta com o líquido.
-
-Os resultados da turma foram os seguintes (médias de cada grupo):
-
-|Grupo|Proteína|Ângulo controlo (°)|Ângulo com proteína (°)|UFC/mL controlo|UFC/mL com proteína|
-|---|---|---|---|---|---|
-|G1|Albumina|48,9|48,7|4,6 × 10⁵|9,9 × 10⁵|
-|G2|Fibronectina|60,3|49,7|4,1 × 10⁵|8,3 × 10⁵|
-|G3|Albumina|58,8|51,6|7,4 × 10⁵|7,1 × 10⁵|
-|G4|Fibronectina|48,6|49,3|4,7 × 10⁵|1,95 × 10⁶|
-
-Numa primeira leitura, todos os ângulos ficaram abaixo de 90°, por isso a HA comportou-se sempre como uma superfície hidrofílica, com ou sem proteína. Na adesão bacteriana, a fibronectina aumentou a adesão nos dois grupos que a estudaram, como se esperava. A albumina deu resultados pouco consistentes: no G1 a adesão até aumentou e no G3 diminuiu muito ligeiramente. No G1, o teste estatístico não mostrou diferença significativa entre o controlo e a albumina. A interpretação completa destes resultados, incluindo as fontes de erro, está na secção 9.
-
-## 0.7 Síntese
-
-Este trabalho parte de uma ideia central: as células e as bactérias não interagem diretamente com o biomaterial, mas sim com a camada de proteínas que adsorve à sua superfície logo nos primeiros segundos. Para testar esta ideia, pré-imergimos HA e PCL em albumina ou fibronectina (com PBS como controlo), medimos a molhabilidade da HA através do ângulo de contacto e quantificámos a adesão de S. epidermidis ao PCL por contagem de UFC.
-
-|Pergunta|Como respondemos|Material|
-|---|---|---|
-|A proteína muda a molhabilidade da superfície?|Ângulo de contacto, trabalho de adesão e de coesão|HA|
-|A proteína muda a adesão bacteriana?|Contagem de UFC das bactérias aderidas|PCL|
-
-|Proteína|Característica principal|Efeito esperado na adesão bacteriana|
-|---|---|---|
-|Nenhuma (PBS)|Controlo|Referência|
-|Albumina|Sem locais de ligação para bactérias, efeito passivante|Diminui|
-|Fibronectina|Proteína adesiva, reconhecida pelas bactérias|Aumenta|
