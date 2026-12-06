@@ -393,13 +393,6 @@ Exemplo de escolha da diluição: numa amostra obtiveram-se mais de 300 colónia
 
 Entre diluições sucessivas, o número de colónias deve descer cerca de 10 vezes. Se não descer, houve erro de pipetagem, mistura insuficiente ou contaminação.
 
-|Erro (45 colónias em 10⁻²)|Resultado|
-|---|---|
-|Esquecer o fator de diluição|4,5 × 10³ (100 vezes menos)|
-|Esquecer a conversão de µL para mL|4,5 × 10³ (100 vezes menos)|
-|Esquecer os dois|45|
-|Correto|4,5 × 10⁵ UFC/mL|
-
 O valor em UFC/mL é a concentração no PBS dos ultrassons. Para obter o total de bactérias aderidas a cada amostra, multiplica-se pelo volume desse PBS (0,5 mL).
 
 ## 13. Estatística
