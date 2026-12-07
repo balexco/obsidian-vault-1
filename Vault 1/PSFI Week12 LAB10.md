@@ -97,7 +97,7 @@ Com a janela de Hamming o efeito é menos visível porque:
 
 - os lóbulos laterais são muito baixos (cerca de $-43$ dB), por isso o far-end leakage é sempre pequeno, qualquer que seja $f_0$;
 - o lóbulo principal ocupa cerca de 4 bins, por isso mesmo com $f_0$ num bin há 3 bins não nulos ($k_0$ e $k_0\pm1$);
-- a variação do pico entre o caso melhor e o pior é menor (cerca de 1,8 dB contra 3,9 dB).
+- a variação do pico entre o caso melhor e o pior é menor (cerca de 1,8 dB contra 3,9 dB)
 
 
 ## Question 5
@@ -135,26 +135,26 @@ O osciloscópio Tektronix (séries TDS1000/TDS2000/TBS1000) calcula a FFT com os
 
 ## Question 6B
 
+Segundo o que encontramos na internet Osciloscope FFT length: 2048
+
 Procedimento (usa o comportamento cíclico da Questão 4):
 
-1. Janela retangular no osciloscópio, $FS = 10$ kHz.
+1. Janela retangular no osciloscópio, $FS = 10$ kHz
 2. Variar a frequência do gerador em passos de 0,1 Hz à volta de 650 Hz.
-3. Registar duas frequências consecutivas $f_1$ e $f_2$ em que o leakage é mínimo (risca mais estreita e mais alta, saias mais baixas).
-4. A distância entre mínimos é a resolução: $f_2 - f_1 = FS/N$, logo $N = FS/(f_2-f_1)$.
+3. Registar duas frequências consecutivas $f_1$ e $f_2$ em que o leakage é mínimo (risca mais estreita e mais alta, saias mais baixas)
+4. A distância entre mínimos é a resolução: $f_2 - f_1 = FS/N$, logo $N = FS/(f_2-f_1)$
 5. Arredondar para a potência de 2 mais próxima.
 
 Valores esperados com $N = 2048$:
 
-|$k$|$f_k = k \cdot 4{,}883$ Hz|
-|---|---|
-|133|649,41 Hz|
-|134|654,30 Hz|
+| $k$ | $f_k = k \cdot 4{,}883$ Hz |
+| --- | -------------------------- |
+| 133 | 649,41 Hz                  |
+| 134 | 654,30 Hz                  |
 
 $N = 10000/4{,}88 \approx 2048$.
 
 Os valores absolutos dos mínimos podem estar ligeiramente desviados porque os relógios do gerador e do osciloscópio não são iguais; o que interessa é o espaçamento entre mínimos.
-
-Osciloscope FFT length: 2048.
 
 ## Question 7
 
