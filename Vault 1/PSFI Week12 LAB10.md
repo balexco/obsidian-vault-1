@@ -83,10 +83,10 @@ $$X(e^{j\omega}) = \frac{1}{2j}\left[W(e^{j(\omega-\omega_0)}) - W(e^{j(\omega+\
 
 A DFT apenas amostra esta DTFT em $\omega_k = 2\pi k/N$. O que se vê em $|X[k]|$ depende da posição de $f_0$ relativamente à grelha de bins, ou seja, da parte fracionária de $f_0 N/FS$:
 
-|Situação|Condição|Onde caem os bins (janela retangular)|Leakage|
-|---|---|---|---|
-|Mínimo|$f_0 = k_0\,FS/N$ ($k_0$ inteiro)|Um bin no pico do lóbulo principal, os restantes nos zeros de $W_R$ (múltiplos de $2\pi/N$)|Nulo: uma só risca|
-|Máximo|$f_0 = (k_0+0{,}5)\,FS/N$|Dois bins iguais nos flancos do lóbulo principal, os restantes perto dos picos dos lóbulos laterais|Máximo|
+| Situação | Condição                          | Onde caem os bins (janela retangular)                                                               | Leakage            |
+| -------- | --------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------ |
+| Mínimo   | $f_0 = k_0\,FS/N$ ($k_0$ inteiro) | Um bin no pico do lóbulo principal, os restantes nos zeros de $W_R$ (múltiplos de $2\pi/N$)         | Nulo: uma só risca |
+| Máximo   | $f_0 = (k_0+0{,}5)\,FS/N$         | Dois bins iguais nos flancos do lóbulo principal, os restantes perto dos picos dos lóbulos laterais | Máximo             |
 
 - Quando $f_0 N/FS$ é inteiro, a janela contém um número inteiro de períodos da sinusoide.
 - Ao variar $f_0$, a grelha de bins "desliza" sobre $W$. A cada aumento de $\Delta f = FS/N$ a situação repete-se, com o pico deslocado de um bin. O leakage é, portanto, periódico em $f_0$ com período $FS/N$.
@@ -184,6 +184,8 @@ Para não haver leakage com janela retangular, $f_0$ tem de ser múltiplo inteir
 - No osciloscópio, 1500 Hz fica entre os bins 307 e 308. Nenhum bin coincide com $f_0$ e a sinusoide espalha-se por todos os bins.
 - Para o osciloscópio, $1500 \cdot N/10000 = 0{,}15N$ nunca é inteiro para $N$ potência de 2, por isso 1500 Hz tem sempre leakage nesta configuração.
 - O osciloscópio mostra a magnitude em dB (10 dB/div), o que torna o leakage muito visível; o STM32F7 usa escala linear.
+
+
 
 ## Question 10
 
